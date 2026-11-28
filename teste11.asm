@@ -200,7 +200,7 @@ SetConsoleOutputCP PROTO, wCodePageID:DWORD
             mov edx, OFFSET nomeFase3
 
             mov habilidadeArco, 0
-            mov habilidadeEscudo, 02
+            mov habilidadeEscudo, 0
 
             mov personagem1_x, 15
             mov personagem1_y, 8
