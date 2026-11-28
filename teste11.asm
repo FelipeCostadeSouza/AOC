@@ -657,13 +657,9 @@ SetConsoleOutputCP PROTO, wCodePageID:DWORD
                 and eax, 8000h
                 jz EscudoeBlock
 
-                INVOKE GetAsyncKeyState, 26h
-                and eax, 8000h
-                jz EscudoeBlock
-
                 INVOKE GetAsyncKeyState, 25h
                 and eax, 8000h
-                jnz pulo
+                jnz EscudoeBlock
 
                 INVOKE GetAsyncKeyState, 27h
                 and eax, 8000h
